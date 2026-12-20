@@ -1,0 +1,355 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "MEN Stack Referencing Related Data - Openhouse",
+    "name": "men-stack-open-house",
+    "type": "Lesson",
+    "about": "Build Open House, a property listing app using the MEN stack. First style the current auth template and practice full CRUD. Then connect users, listings, favorites, and questions using MongoDB relationships.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Clone and run the auth template",
+          "learningObjective": "start a working copy of the current auth template.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Concepts",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Plan features and use CSS guidelines",
+          "learningObjective": "break the application into features and explain what makes a layout professional.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Style the Auth Template",
+          "dirName": "style-the-template",
+          "type": "Content",
+          "skill": "Shared styles, partials, navbar, SVG, alerts and loader",
+          "learningObjective": "style the existing authentication pages with a reusable design.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 1 – Listing Model",
+          "dirName": "listing-model",
+          "type": "Content",
+          "skill": "Define a schema with numbers and strings",
+          "learningObjective": "create the Listing model and prepare the MVC files.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 2 – Index and New Pages",
+          "dirName": "listing-pages",
+          "type": "Content",
+          "skill": "Render page skeletons and make a form",
+          "learningObjective": "build the index and new listing views, then connect their GET routes.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 3 – Create and Read All",
+          "dirName": "listing-create-and-index",
+          "type": "Content",
+          "skill": "Save listing documents and display cards",
+          "learningObjective": "save new listings and display all listings with CSS cards.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 4 – Read One Listing",
+          "dirName": "listing-show",
+          "type": "Content",
+          "skill": "Build the Show view and dynamic route",
+          "learningObjective": "display a single property using its ID.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 5 – Update and Delete",
+          "dirName": "listing-edit-and-delete",
+          "type": "Content",
+          "skill": "Pre-fill a form, method override, delete a record",
+          "learningObjective": "edit and delete a listing using its ID.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 6 – Protect CRUD",
+          "dirName": "listing-protection",
+          "type": "Content",
+          "skill": "Reuse authentication middleware and conditionals",
+          "learningObjective": "restrict create, update, and delete actions to signed-in users.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "ERDs and Ownership",
+          "dirName": "ownership",
+          "type": "Content",
+          "skill": "One-to-many references, populate, authorization",
+          "learningObjective": "draw an ERD and connect listings to their owners using referenced data.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Favorites",
+          "dirName": "favorites",
+          "type": "Content",
+          "skill": "Many-to-many references and array updates",
+          "learningObjective": "model and implement a many-to-many relationship using an array of user IDs.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Embedding vs. Referencing",
+          "dirName": "embedded-relationships",
+          "type": "Content",
+          "skill": "Compare document models and choose a relationship",
+          "learningObjective": "explain when embedding or referencing is a good fit.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Questions on Listings",
+          "dirName": "listing-questions",
+          "type": "Content",
+          "skill": "Create a subdocument schema and reference authors",
+          "learningObjective": "store and display questions embedded in listings.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Formatting Currency",
+          "dirName": "formatting-currency",
+          "type": "Content",
+          "skill": "Display BHD prices consistently",
+          "learningObjective": "format currency in the view while keeping prices numeric in MongoDB.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Clone and run the auth template",
+          "learningObjective": "start a working copy of the current auth template.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Concepts",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Plan features and use CSS guidelines",
+          "learningObjective": "break the application into features and explain what makes a layout professional.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Style the Auth Template",
+          "dirName": "style-the-template",
+          "type": "Content",
+          "skill": "Shared styles, partials, navbar, SVG, alerts and loader",
+          "learningObjective": "style the existing authentication pages with a reusable design.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 1 – Listing Model",
+          "dirName": "listing-model",
+          "type": "Content",
+          "skill": "Define a schema with numbers and strings",
+          "learningObjective": "create the Listing model and prepare the MVC files.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 2 – Index and New Pages",
+          "dirName": "listing-pages",
+          "type": "Content",
+          "skill": "Render page skeletons and make a form",
+          "learningObjective": "build the index and new listing views, then connect their GET routes.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 3 – Create and Read All",
+          "dirName": "listing-create-and-index",
+          "type": "Content",
+          "skill": "Save listing documents and display cards",
+          "learningObjective": "save new listings and display all listings with CSS cards.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 4 – Read One Listing",
+          "dirName": "listing-show",
+          "type": "Content",
+          "skill": "Build the Show view and dynamic route",
+          "learningObjective": "display a single property using its ID.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 5 – Update and Delete",
+          "dirName": "listing-edit-and-delete",
+          "type": "Content",
+          "skill": "Pre-fill a form, method override, delete a record",
+          "learningObjective": "edit and delete a listing using its ID.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "🎓 You Do: 6 – Protect CRUD",
+          "dirName": "listing-protection",
+          "type": "Content",
+          "skill": "Reuse authentication middleware and conditionals",
+          "learningObjective": "restrict create, update, and delete actions to signed-in users.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "ERDs and Ownership",
+          "dirName": "ownership",
+          "type": "Content",
+          "skill": "One-to-many references, populate, authorization",
+          "learningObjective": "draw an ERD and connect listings to their owners using referenced data.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Favorites",
+          "dirName": "favorites",
+          "type": "Content",
+          "skill": "Many-to-many references and array updates",
+          "learningObjective": "model and implement a many-to-many relationship using an array of user IDs.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Embedding vs. Referencing",
+          "dirName": "embedded-relationships",
+          "type": "Content",
+          "skill": "Compare document models and choose a relationship",
+          "learningObjective": "explain when embedding or referencing is a good fit.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Questions on Listings",
+          "dirName": "listing-questions",
+          "type": "Content",
+          "skill": "Create a subdocument schema and reference authors",
+          "learningObjective": "store and display questions embedded in listings.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Formatting Currency",
+          "dirName": "formatting-currency",
+          "type": "Content",
+          "skill": "Display BHD prices consistently",
+          "learningObjective": "format currency in the view while keeping prices numeric in MongoDB.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}

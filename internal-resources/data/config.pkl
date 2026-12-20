@@ -1,0 +1,58 @@
+amends "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl"
+
+import "microlessons.pkl" as mls
+
+// See template.pkl for full configuration options available here.
+
+// After modifying this file, use this command while in the root directory
+// for this project to create the final configuration file (config.json):
+// pkl eval -f json ./internal-resources/data/config.pkl -o %{moduleDir}/%{moduleName}.%{outputFormat}
+
+repo {
+  // This name is shown in the header nav to navigate users home
+  friendlyName = "MEN Stack Referencing Related Data - Openhouse"
+  // This must match the repo name as it appears on GitHub exactly
+  name = "men-stack-referencing-related-data-openhouse"
+  type = "Lesson"
+}
+
+courses {
+  new {
+    name = "fallback"
+    microlessons {
+      mls.lesson1
+      mls.lesson2
+      mls.lesson3
+      mls.lesson4
+      mls.lesson5
+      mls.lesson6
+      mls.lesson7
+      mls.lesson8
+      mls.lesson9
+      mls.lesson10
+      mls.lesson11
+      mls.lesson12
+      mls.lesson13
+      mls.lesson14
+    }
+  }
+  new {
+    name = "fallback"
+    microlessons {
+      mls.lesson1
+      mls.lesson2
+      mls.lesson3
+      mls.lesson4
+      mls.lesson5
+      mls.lesson6
+      mls.lesson7
+      mls.lesson8
+      mls.lesson9
+      mls.lesson10
+      mls.lesson11
+      mls.lesson12
+      mls.lesson13
+      mls.lesson14
+    }
+  }
+}

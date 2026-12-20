@@ -1,0 +1,100 @@
+import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl" as Template
+
+lesson1 = new Template.Microlesson {
+  friendlyName = "Setup"
+  dirName = "setup"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson2 = new Template.Microlesson {
+  friendlyName = "Concepts"
+  dirName = "concepts"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson3 = new Template.Microlesson {
+  friendlyName = "Style the Auth Template"
+  dirName = "style-the-template"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson4 = new Template.Microlesson {
+  friendlyName = "🎓 You Do: 1 – Listing Model"
+  dirName = "listing-model"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson5 = new Template.Microlesson {
+  friendlyName = "🎓 You Do: 2 – Index and New Pages"
+  dirName = "listing-pages"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson6 = new Template.Microlesson {
+  friendlyName = "🎓 You Do: 3 – Create and Read All"
+  dirName = "listing-create-and-index"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson7 = new Template.Microlesson {
+  friendlyName = "🎓 You Do: 4 – Read One Listing"
+  dirName = "listing-show"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson8 = new Template.Microlesson {
+  friendlyName = "🎓 You Do: 5 – Update and Delete"
+  dirName = "listing-edit-and-delete"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson9 = new Template.Microlesson {
+  friendlyName = "🎓 You Do: 6 – Protect CRUD"
+  dirName = "listing-protection"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson10 = new Template.Microlesson {
+  friendlyName = "ERDs and Ownership"
+  dirName = "ownership"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson11 = new Template.Microlesson {
+  friendlyName = "Favorites"
+  dirName = "favorites"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson12 = new Template.Microlesson {
+  friendlyName = "Embedding vs. Referencing"
+  dirName = "embedded-relationships"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson13 = new Template.Microlesson {
+  friendlyName = "Questions on Listings"
+  dirName = "listing-questions"
+  type = "Content"
+  videoUrl = ""
+}
+
+lesson14 = new Template.Microlesson {
+  friendlyName = "Formatting Currency"
+  dirName = "formatting-currency"
+  type = "Content"
+  videoUrl = ""
+}
+
